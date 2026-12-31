@@ -1,0 +1,14 @@
+# Ambiente virtual
+.venv/
+
+# Cache do Python
+__pycache__/
+*.py[cod]
+
+# Ferramentas de análise
+.mypy_cache/
+.flake8_cache/
+
+# Ficheiros temporários
+*.swp
+*.tmp
